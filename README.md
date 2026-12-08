@@ -48,8 +48,8 @@ I'm a developer who likes turning ideas into working software, from full-stack w
 
 <div align="center">
 
-<img height="165" src="./profile/stats.svg" alt="GitHub stats"/>
-<img height="165" src="./profile/top-langs.svg" alt="Top languages"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=VaishnavAjish&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=VaishnavAjish&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com/?user=VaishnavAjish&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
