@@ -48,10 +48,10 @@ I'm a developer who likes turning ideas into working software, from full-stack w
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=VaishnavAjish&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=false&count_private=false" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnavAjish&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages"/>
+<img height="165" src="./profile/stats.svg" alt="GitHub stats"/>
+<img height="165" src="./profile/top-langs.svg" alt="Top languages"/>
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=VaishnavAjish&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com/?user=VaishnavAjish&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 </div>
 
@@ -61,6 +61,6 @@ I'm a developer who likes turning ideas into working software, from full-stack w
 
 **Thanks for stopping by! Feel free to explore my repos or reach out for a collaboration.** 🚀
 
-[![Visitor count](https://visitcount.itsvg.in/api?id=VaishnavAjish&icon=0&color=0)](https://visitcount.itsvg.in)
+![Profile views](https://komarev.com/ghpvc/?username=VaishnavAjish&color=58a6ff&style=flat-square&label=Profile+views)
 
 </div>
